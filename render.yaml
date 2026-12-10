@@ -1,0 +1,15 @@
+# Optional: lets Render create the service from this file (New > Blueprint).
+# The dashboard steps in README.md work without it.
+services:
+  - type: web
+    name: inner-circle
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: UPSTASH_REDIS_REST_URL
+        sync: false
+      - key: UPSTASH_REDIS_REST_TOKEN
+        sync: false

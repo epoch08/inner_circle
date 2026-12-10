@@ -1,0 +1,17 @@
+{
+  "name": "inner-circle",
+  "version": "1.0.0",
+  "description": "Inner Circle: a live multiplayer game about how well your friends really know each other.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node test/sim.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "license": "MIT"
+}
